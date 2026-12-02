@@ -1,0 +1,33 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*credentials*
+*secret*
+*token*
+*.pem
+*.key
+
+# Node / Playwright artifacts
+node_modules/
+05_Playwright_Automation/node_modules/
+05_Playwright_Automation/playwright-report/
+05_Playwright_Automation/test-results/
+05_Playwright_Automation/reports/
+05_Playwright_Automation/traces/
+05_Playwright_Automation/screenshots/
+05_Playwright_Automation/.auth/
+
+# Browser profiles & session storage
+**/playwright/.auth/
+**/user-data-dir/
+storageState*.json
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.xlsx
+*.log

@@ -1,0 +1,11 @@
+# CampusPe Pre-Production Risk Assessment
+
+| Risk ID | Risk Description | Category | Likelihood | Impact | Mitigation / QA Action |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **RSK-01** | **SPA Route 404 on Direct Load / Refresh:** Direct navigation to `/coming-soon/college`, `/coming-soon/company`, `/login`, `/dashboard` returns server HTTP 404. | Technical / Routing | High | High | Test both in-app router clicks and direct URL reloads; log confirmed routing defects with HTTP 404 evidence. |
+| **RSK-02** | **Misrouted Sign-Up Persona Flow:** `"I’m Hiring"` in Sign Up modal routes to `/coming-soon/college` instead of `/coming-soon/company`. | Functional / UX | High | High | Verify every role-selection entry point and document mismatch as a confirmed defect. |
+| **RSK-03** | **Blocked Authenticated Flows:** Lack of authorized test credentials/OTP prevents verifying logged-in dashboard, resume upload persistence, and Auto Apply end-to-end. | Access / Environment | High | Medium | Test all pre-auth validation, negative login, and public API guards; truthfully mark post-login tests `BLOCKED`. |
+| **RSK-04** | **Third-Party Favicon Dependencies:** Job cards rely on external favicon services (`google.com/s2/favicons`, `t2.gstatic.com/faviconV2`) that return 404 or fail to render. | External Dependency | High | Low–Medium | Inspect network responses and image `naturalWidth` across `/jobs/` cards; report broken/404 favicon requests. |
+| **RSK-05** | **Geographic Filter Accuracy:** Default `India` filter on `/jobs/` surfaces non-India roles (e.g., Nordics, San Antonio). | Data Quality / Functional | Medium | Medium | Inspect `/api/jobs/live?country=india` payload vs UI badges and log discrepancy if reproducible. |
+| **RSK-06** | **Incomplete Footer & Cross-Env Links:** Placeholder `href="#"` links and production `www.campuspe.com/privacy` link on preprod. | Release Readiness | High | Medium | Audit every header and footer `<a>` element and log incomplete/cross-env links. |
+| **RSK-07** | **External Rate Limiting or Data Drift:** Live job counts (`4,302` vs `4,016`) and dynamic listings may shift between manual and automated runs. | Test Stability | Medium | Low | Assert structural contracts and non-empty thresholds in Playwright rather than brittle exact job titles/counts. |

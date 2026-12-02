@@ -1,0 +1,331 @@
+[
+  {
+    "tag": "landing",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "landing",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "landing",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "landing",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "landing",
+    "method": "GET",
+    "url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://eyebot.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "landing",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "landing",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "landing",
+    "method": "GET",
+    "url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://eyebot.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "landing",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "auth_signin",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "auth_signin",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/auth/login",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "auth_signup",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "auth_signup",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "auth_signup",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "auth_signup",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://eyebot.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=all&sort=recommended&limit=20&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&type=Internship&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://icfcjb.fa.ocs.oraclecloud.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://egup.fa.us2.oraclecloud.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&similar=react+react+reactjs+javascript+frontend&prefQ=react&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&similar=zzzzqqqq9999nonexistentrole&prefQ=zzzzqqqq9999nonexistentrole&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&similar=%40%23%24%25%5E%26*%28%29&offset=0",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://eyebot.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/auth/me",
+    "status": 429,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://eyebot.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&similar=%40%23%24%25%5E%26*%28%29&offset=20",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://rentokilinitial.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://weir.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://icfcjb.fa.ocs.oraclecloud.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://egup.fa.us2.oraclecloud.com&size=128",
+    "status": 404,
+    "type": "image"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&similar=%40%23%24%25%5E%26*%28%29&offset=40",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "GET",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/greenhouse%3Agreenhouse%3Ahttps%3A%2F%2Fjob-boards.greenhouse.io%2Foneimaging%2Fjobs%2F4018408009",
+    "status": 200,
+    "type": "fetch"
+  },
+  {
+    "tag": "jobs",
+    "method": "POST",
+    "url": "https://api-preprod.campuspe.com/api/jobs/live/track",
+    "status": 204,
+    "type": "fetch"
+  }
+]

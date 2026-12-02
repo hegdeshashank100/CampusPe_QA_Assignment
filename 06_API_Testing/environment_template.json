@@ -1,0 +1,23 @@
+{
+  "name": "CampusPe Pre-Production Environment",
+  "values": [
+    {
+      "key": "webBaseUrl",
+      "value": "https://preprod-5927.campuspe.com",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "apiBaseUrl",
+      "value": "https://api-preprod.campuspe.com",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "authToken",
+      "value": "",
+      "type": "secret",
+      "enabled": true
+    }
+  ]
+}

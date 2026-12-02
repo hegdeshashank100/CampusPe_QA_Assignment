@@ -1,0 +1,167 @@
+{
+  "info": {
+    "name": "CampusPe Pre-Production API Suite",
+    "description": "Authorized non-destructive API test collection for CampusPe pre-production endpoints discovered during application reconnaissance.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth - GET /api/auth/me (Unauthenticated)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Content-Type is JSON', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); });",
+              "pm.test('User is null when unauthenticated', function () { var j = pm.response.json(); pm.expect(j.data.user).to.eql(null); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{apiBaseUrl}}/api/auth/me",
+          "host": ["{{apiBaseUrl}}"],
+          "path": ["api", "auth", "me"]
+        }
+      }
+    },
+    {
+      "name": "Jobs - GET /api/jobs/live (Default India Feed)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Returns data object', function () { var j = pm.response.json(); pm.expect(j).to.have.property('data'); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{apiBaseUrl}}/api/jobs/live?country=india&sort=recommended&limit=20&offset=0",
+          "host": ["{{apiBaseUrl}}"],
+          "path": ["api", "jobs", "live"],
+          "query": [
+            { "key": "country", "value": "india" },
+            { "key": "sort", "value": "recommended" },
+            { "key": "limit", "value": "20" },
+            { "key": "offset", "value": "0" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Jobs - GET /api/jobs/live (Internship & Remote Filter)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('JSON response', function () { pm.response.to.be.json; });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{apiBaseUrl}}/api/jobs/live?country=india&sort=newest&workplace=Remote&limit=20&offset=0",
+          "host": ["{{apiBaseUrl}}"],
+          "path": ["api", "jobs", "live"],
+          "query": [
+            { "key": "country", "value": "india" },
+            { "key": "sort", "value": "newest" },
+            { "key": "workplace", "value": "Remote" },
+            { "key": "limit", "value": "20" },
+            { "key": "offset", "value": "0" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Jobs - GET /api/jobs/live (Keyword Search)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{apiBaseUrl}}/api/jobs/live?country=india&sort=recommended&limit=20&similar=react&prefQ=react&offset=0",
+          "host": ["{{apiBaseUrl}}"],
+          "path": ["api", "jobs", "live"],
+          "query": [
+            { "key": "country", "value": "india" },
+            { "key": "sort", "value": "recommended" },
+            { "key": "limit", "value": "20" },
+            { "key": "similar", "value": "react" },
+            { "key": "prefQ", "value": "react" },
+            { "key": "offset", "value": "0" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Jobs - GET /api/jobs/live (Boundary Negative Offset)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{apiBaseUrl}}/api/jobs/live?country=india&limit=20&offset=-1",
+          "host": ["{{apiBaseUrl}}"],
+          "path": ["api", "jobs", "live"],
+          "query": [
+            { "key": "country", "value": "india" },
+            { "key": "limit", "value": "20" },
+            { "key": "offset", "value": "-1" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Jobs - GET /api/jobs/live (Boundary Excessive Limit)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{apiBaseUrl}}/api/jobs/live?country=india&limit=9999&offset=0",
+          "host": ["{{apiBaseUrl}}"],
+          "path": ["api", "jobs", "live"],
+          "query": [
+            { "key": "country", "value": "india" },
+            { "key": "limit", "value": "9999" },
+            { "key": "offset", "value": "0" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Jobs - POST /api/jobs/live/track (Invalid Empty Body)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{apiBaseUrl}}/api/jobs/live/track",
+          "host": ["{{apiBaseUrl}}"],
+          "path": ["api", "jobs", "live", "track"]
+        }
+      }
+    }
+  ]
+}

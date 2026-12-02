@@ -1,0 +1,107 @@
+[
+  {
+    "tag": "landing",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "landing",
+    "type": "info",
+    "text": "Launched external handler for 'mailto:contactus@campuspe.com?subject=Find%20candidates%20on%20CampusPe&body=Hi%20CampusPe%20team%2C%0A%0APlease%20help%20us%20find%20candidates%20for%20this%20role%3A%0A%0AFrontend%20Eng%20(React)%20%E2%80%94%20React%2C%20TypeScript%2C%20Tailwind%2C%20%E2%80%A6'."
+  },
+  {
+    "tag": "landing",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "auth_signin",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "auth_signin",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "auth_signup",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "auth_signup",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "auth_signup",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "auth_signup",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+    "tag": "jobs",
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 ()"
+  }
+]
